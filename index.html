@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeyasimhaa R | AI & Data Science Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Jeyasimhaa R, an enthusiastic Artificial Intelligence and Data Science graduate. Discover projects in Deep Learning, Machine Learning, and Cyber Security.">
+  <meta name="keywords" content="Jeyasimhaa R, Artificial Intelligence, Data Science, Machine Learning, Deep Learning, Portfolio, Resume, Cyber Security">
+  <meta name="author" content="Jeyasimhaa R">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Jeyasimhaa R | AI & Data Science Portfolio">
+  <meta property="og:description" content="Portfolio of Jeyasimhaa R, specializing in Machine Learning, Deep Learning, and Computer Vision.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="mainHeader">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">JR</span>.DS
+      </a>
+      
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#playground" class="nav-link">AI Terminal</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <!-- Light Mode Icon (Sun) -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Dark Mode Icon (Moon) -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-content container">
+        <div class="hero-badge">AI & DATA SCIENCE SPECIALIST</div>
+        <h1 class="hero-title">
+          Hi, I am <span class="highlight-text">Jeyasimhaa R</span>
+        </h1>
+        <h2 class="hero-subtitle">
+          I shape data into <span class="typing-text" id="typingText">Predictive Intelligence</span>
+        </h2>
+        <p class="hero-description">
+          An enthusiastic Artificial Intelligence and Data Science graduate specializing in machine learning models, deep learning frameworks, and secure computer vision solutions. Eager to turn complex data into actionable impact.
+        </p>
+        
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          <button id="printCvBtn" class="btn btn-tertiary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Print / Save CV
+          </button>
+        </div>
+
+        <div class="social-quicklinks">
+          <a href="mailto:rjey0711@gmail.com" class="social-pill" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            rjey0711@gmail.com
+          </a>
+          <a href="tel:+919940928677" class="social-pill" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            +91 9940928677
+          </a>
+          <a href="https://github.com/Jeyasimhaa" class="social-pill" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/jeyasimhaa-r-337509326/" class="social-pill" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section container section-padding" id="about">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Academic foundations and career objective</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Career Objective -->
+        <div class="card glass-card obj-card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+          </div>
+          <h3>Career Objective</h3>
+          <p>
+            Enthusiastic Artificial Intelligence and Data Science graduate with a solid foundation in machine learning, data analysis, and programming. Proficient in Python, C and Java, with hands-on experience in building predictive models, analyzing datasets, and solving real-world problems. Eager to apply technical skills, learn continuously, and contribute effectively to innovative, data-driven teams.
+          </p>
+        </div>
+
+        <!-- Education Timeline -->
+        <div class="card glass-card edu-card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+          </div>
+          <h3>Educational Qualification</h3>
+          
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024 – 2027</span>
+                <h4>B.Sc Computer Science with Cyber Security</h4>
+                <p class="institution">Rathinam Global University</p>
+                <div class="timeline-badge">CGPA: 8.27</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2023 – 2025</span>
+                <h4>Higher Secondary Certificate (HSC)</h4>
+                <p class="institution">T.M.H.N.U.V MHSS, Theni</p>
+                <p class="meta-info">Theni, PIN: 625 531</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Languages & Personal info -->
+      <div class="languages-row card glass-card">
+        <h3>Communication Languages</h3>
+        <div class="languages-grid">
+          <div class="lang-tag">
+            <span class="lang-name">English</span>
+            <div class="lang-bars">
+              <span class="lang-bar fill" title="Read">R</span>
+              <span class="lang-bar fill" title="Write">W</span>
+              <span class="lang-bar fill" title="Speak">S</span>
+            </div>
+          </div>
+          <div class="lang-tag">
+            <span class="lang-name">Tamil</span>
+            <div class="lang-bars">
+              <span class="lang-bar fill" title="Read">R</span>
+              <span class="lang-bar fill" title="Write">W</span>
+              <span class="lang-bar fill" title="Speak">S</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section section-padding" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills Summary</h2>
+          <p class="section-subtitle">Technical toolkit, competencies, and core strengths</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="card glass-card skill-card-wrapper">
+            <h3 class="skill-category-title">Programming Languages</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-percentage">75%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C Programming</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Competencies -->
+          <div class="card glass-card skill-card-wrapper">
+            <h3 class="skill-category-title">Core Competencies</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Machine Learning</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Artificial Intelligence</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Deep Learning</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="card glass-card skill-card-wrapper">
+            <h3 class="skill-category-title">Soft Skills</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Problem Solving & Analytical Thinking</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Organization & Time Management</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Team Collaboration</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Continuous Learning Mindset</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill progress-95"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section container section-padding" id="projects">
+      <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Real-world applications of ML/DL and algorithms</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="dl">Deep Learning</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projectsGrid">
+        
+        <!-- Project 1: Deep Learning -->
+        <div class="project-card card glass-card" data-category="dl">
+          <div class="project-img-simulation dl-sim">
+            <!-- Simulated screen content -->
+            <div class="sim-overlay">
+              <span class="pulse-dot"></span>
+              <span class="sim-label">COMPUTER VISION LIVE</span>
+            </div>
+            <div class="counting-box-sim">
+              <div class="det-box car">Car: 94%</div>
+              <div class="det-box bus">Bus: 89%</div>
+              <div class="det-box bike">Bike: 92%</div>
+            </div>
+            <div class="stats-counter-sim">
+              <span>Total: <strong id="simVehicleCount">18</strong></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="proj-badge">Deep Learning</span>
+              <span class="proj-badge cv">Computer Vision</span>
+            </div>
+            <h3>Vehicle Detection & Counting System</h3>
+            <p>Developed a deep learning-based vehicle detection and counting system using computer vision techniques to identify and count vehicles such as cars, buses, bikes, and auto-rickshaws from camera footage in real time.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>OpenCV</span>
+              <span>Deep Learning</span>
+              <span>YOLO / CNN</span>
+              <span>Real-Time Processing</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-demo btn-primary" onclick="openDemoModal('vehicle-detection')">Run Interactive Demo</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: KNN -->
+        <div class="project-card card glass-card" data-category="ml">
+          <div class="project-img-simulation knn-sim">
+            <canvas id="knnMiniCanvas" width="300" height="180"></canvas>
+            <div class="sim-overlay">
+              <span class="sim-label">KNN BOUNDARY VISUALIZER</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="proj-badge ml-badge">Machine Learning</span>
+              <span class="proj-badge math">Classification</span>
+            </div>
+            <h3>K-Nearest Neighbors (KNN) Classifier</h3>
+            <p>Implemented a K-Nearest Neighbors classifier to categorize data points based on proximity. Evaluated model accuracy and tuned hyperparameters (k-value, distance metrics) to improve performance on real-world datasets.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Scikit-Learn</span>
+              <span>Hyperparameter Tuning</span>
+              <span>NumPy & Pandas</span>
+              <span>Data Normalization</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-demo btn-primary" onclick="openDemoModal('knn')">Run Interactive Demo</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Decision Tree -->
+        <div class="project-card card glass-card" data-category="ml">
+          <div class="project-img-simulation tree-sim">
+            <div class="tree-node-visual">
+              <div class="sim-tree-branch">Root Node: X &le; 2.5</div>
+              <div class="sim-tree-leaves">
+                <span>L: Leaf A</span>
+                <span>R: Node Y &le; 0.8</span>
+              </div>
+            </div>
+            <div class="sim-overlay">
+              <span class="sim-label">DECISION TREE PLOTTER</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="proj-badge ml-badge">Machine Learning</span>
+              <span class="proj-badge pruning">Optimization</span>
+            </div>
+            <h3>Decision Tree Classifier with Pruning</h3>
+            <p>Built an optimized decision tree model to solve classification tasks. Applied cost-complexity pruning techniques to prevent overfitting and validated robustness using k-fold cross-validation.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Scikit-Learn</span>
+              <span>Decision Trees</span>
+              <span>Model Pruning</span>
+              <span>Cross-Validation</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-demo btn-primary" onclick="openDemoModal('decision-tree')">Run Interactive Demo</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Linear Regression -->
+        <div class="project-card card glass-card" data-category="ml">
+          <div class="project-img-simulation regression-sim">
+            <canvas id="regressionMiniCanvas" width="300" height="180"></canvas>
+            <div class="sim-overlay">
+              <span class="sim-label">REGRESSION FIT PLOT</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="proj-badge ml-badge">Machine Learning</span>
+              <span class="proj-badge stat">Regression</span>
+            </div>
+            <h3>Linear Regression Predictive Model</h3>
+            <p>Developed and trained a linear regression model to analyze and predict continuous outcomes based on structured datasets, applying key preprocessing, feature selection, and residual evaluation techniques.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Feature Engineering</span>
+              <span>Matplotlib</span>
+              <span>Pandas</span>
+              <span>Residual Analysis</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-demo btn-primary" onclick="openDemoModal('linear-regression')">Run Interactive Demo</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- AI Playground Terminal Section -->
+    <section class="playground-section section-padding" id="playground">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Interactive AI Console</h2>
+          <p class="section-subtitle">Query Jeyasimhaa's portfolio database in real time</p>
+        </div>
+
+        <div class="terminal-container card glass-card">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+            </div>
+            <div class="terminal-title">jeyasimhaa-agent@ds-portfolio: ~</div>
+          </div>
+          
+          <div class="terminal-body" id="terminalBody">
+            <div class="terminal-line">
+              <span class="terminal-system">System: Initialize jeyasimhaa-portfolio-v1.0.0... Success.</span>
+            </div>
+            <div class="terminal-line">
+              <span class="terminal-system">Welcome to the interactive portfolio query terminal. Type <span class="cmd-highlight">help</span> to see available commands or click the shortcut buttons below!</span>
+            </div>
+          </div>
+
+          <div class="terminal-input-row">
+            <span class="terminal-prompt">jeyasimhaa-agent:~$</span>
+            <input type="text" id="terminalInput" placeholder="Type a command (e.g. help, skills, resume)..." autocomplete="off">
+          </div>
+          
+          <div class="terminal-shortcuts">
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('help')">help</button>
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('skills')">skills</button>
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('projects')">projects</button>
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('objective')">career-goal</button>
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('education')">education</button>
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('contact')">contact-info</button>
+            <button class="terminal-shortcut-btn" onclick="executeTerminalCommand('clear')">clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section container section-padding" id="contact">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's discuss opportunities, projects, or collaborations</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Cards -->
+        <div class="contact-info-cards">
+          <div class="card glass-card contact-info-card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="info-content">
+              <h4>Email Address</h4>
+              <a href="mailto:rjey0711@gmail.com">rjey0711@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="card glass-card contact-info-card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="info-content">
+              <h4>Phone Number</h4>
+              <a href="tel:+919940928677">+91 9940928677</a>
+            </div>
+          </div>
+
+          <div class="card glass-card contact-info-card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="info-content">
+              <h4>Location Details</h4>
+              <p>Theni, Tamil Nadu, India - 625 531</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="card glass-card contact-form-card">
+          <form id="contactForm" onsubmit="handleContactSubmit(event)">
+            <div class="form-row">
+              <div class="input-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" required placeholder="John Doe">
+              </div>
+              <div class="input-group">
+                <label for="contactEmail">Your Email</label>
+                <input type="email" id="contactEmail" required placeholder="john@example.com">
+              </div>
+            </div>
+            <div class="input-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" required placeholder="Project Collaboration">
+            </div>
+            <div class="input-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="6" required placeholder="Hi Jeyasimhaa, I'd like to talk about a data science opportunity..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" id="formSubmitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="loading-spinner"></span>
+            </button>
+            <div class="form-feedback" id="formFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Jeyasimhaa R. Built with modern HSL styles, clean semantic HTML5, and responsive scripts.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/Jeyasimhaa" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jeyasimhaa-r-337509326/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:rjey0711@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dynamic Demo Modals -->
+  <div class="modal-backdrop" id="demoModal">
+    <div class="modal card glass-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Simulation Demo</h3>
+        <button class="modal-close" onclick="closeDemoModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Interactive content will be injected here -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" onclick="closeDemoModal()">Close Demo</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
